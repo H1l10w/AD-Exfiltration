@@ -57,11 +57,17 @@ If you still want to specify the port and maximum file size, pass an empty token
 ./server ~/fclab_incoming "" 5050 104857600
 ```
 
+<img width="889" height="428" alt="server" src="https://github.com/user-attachments/assets/4e0c869c-f547-40de-b5e4-0d06e8bad0e0" />
+
+
 Then run the Windows client without setting `FCLAB_TOKEN` or providing a token:
 
 ```cmd
 client.exe 192.168.56.102 C:\path\to\testfile.bin
 ```
+
+<img width="1340" height="334" alt="client" src="https://github.com/user-attachments/assets/3054cf76-dbb0-4f59-ad13-58fd5c621bd8" />
+
 
 The server displays a warning when authentication is disabled. This mode should only be used on an isolated lab network, never on a shared or production network.
 
