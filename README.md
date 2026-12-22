@@ -7,7 +7,7 @@ cd project_b_tcp
 gcc -O2 -Wall -Wextra -Icommon -o server linux_server/server.c common/sha256.c
 ```
 
-### 3.3 Build – Windows Client (MinGW-w64)
+### 2 Build – Windows Client (MinGW-w64)
 
 Copy the entire `project_b_tcp` directory to your Windows VM or access it through a shared folder. Then open a MinGW-w64 terminal and run:
 
@@ -21,7 +21,7 @@ OR
 gcc -O2 -Wall -Wextra -Icommon -o client.exe windows_client/client.c common/sha256.c -lws2_32
 ```
 
-### 3.4 Run
+### 4  Run
 
 On Ubuntu, create a directory for incoming files and start the server with your lab token, port, and maximum file size:
 
